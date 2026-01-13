@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Prestige Wheels</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" style="background-color: var(--primary-color);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/icons/logo.png" alt="Prestige Wheels Logo">
+                Prestige Wheels
+            </a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fleet.html">Fleet</a></li>
+                <li><a href="contact.html" style="color: var(--accent-color);">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-primary"
+                        style="padding: 8px 20px; color: var(--primary-color);">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header section-padding" style="background-color: var(--bg-light); padding-top: 120px;">
+        <div class="container text-center">
+            <h1>Start Your Journey</h1>
+            <p>Book your dream car today or get in touch with our team.</p>
+        </div>
+    </header>
+
+    <!-- Contact & Booking Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Booking Form -->
+                <div class="booking-form-container">
+                    <h2 class="mb-4">Book a Reservation</h2>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="car-select">Select Vehicle</label>
+                            <select id="car-select" required>
+                                <option value="" disabled selected>Choose a car...</option>
+                                <option value="350">Range Rover Autobiography ($350/day)</option>
+                                <option value="400">Mercedes-Benz S-Class ($400/day)</option>
+                                <option value="1200">Lamborghini Huracán ($1200/day)</option>
+                                <option value="950">Bentley Continental GT ($950/day)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pickup-date">Pick-up Date</label>
+                                <input type="date" id="pickup-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="return-date">Return Date</label>
+                                <input type="date" id="return-date" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" placeholder="e.g. Los Angeles Airport" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="price-estimate" id="price-estimate" style="display: none;">
+                            <h3>Estimated Total: <span style="color: var(--accent-color);">$0</span></h3>
+                            <p class="text-sm">Includes basic insurance and taxes.</p>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Confirm
+                            Booking</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="mb-4">Contact Information</h2>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Luxury Lane, Beverly Hills, CA 90210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>concierge@prestigewheels.com</p>
+                        </div>
+                    </div>
+
+                    <div class="map-placeholder"
+                        style="background: #e2e8f0; height: 250px; border-radius: 12px; margin-top: 30px; display: flex; align-items: center; justify-content: center;">
+                        <span style="color: var(--text-dark); opacity: 0.6;">Map Widget Placeholder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--primary-color); color: var(--white); padding: 40px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2026 Prestige Wheels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>
